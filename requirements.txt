@@ -1,0 +1,17 @@
+# Core scientific dependencies
+torch
+numpy
+pandas
+scipy
+matplotlib
+netCDF4
+
+# Data fetching
+requests
+
+# Interactive station maps
+folium
+
+# CLI framework
+typer[all]
+rich

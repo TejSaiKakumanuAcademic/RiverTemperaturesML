@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rivertemp-cli"
+version = "0.1.0"
+description = "Consumer CLI for river water temperature modeling using MLP, PINN, and EQUATIONS."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "netCDF4",
+    "requests",
+    "folium",
+    "typer[all]",
+    "rich",
+]
+
+[project.scripts]
+rivertemp = "rivertemp.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["rivertemp*"]
