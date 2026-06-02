@@ -1,6 +1,6 @@
 # RiverTemperaturesML
 
-**A Machine Learning & Physics-Informed Framework for River Water Temperature Forecasting**
+**A Machine Learning & Physics-Informed Framework for River Water Temperature Forecasting (v1.0)**
 
 `RiverTemperaturesML` is a research-grade Python framework designed to predict and forecast 24-hour river water temperatures using standard meteorological forcings. It leverages a combination of standard Multi-Layer Perceptrons (MLPs), Physics-Informed Neural Networks (PINNs), and pure physics-based equations to deliver accurate and physically constrained models.
 
@@ -8,6 +8,10 @@
 
 ## 👨‍🔬 Author
 **Tej Sai Kakumanu**  
+*University of Massachusetts Dartmouth*  
+
+## 👨‍🔬 Author
+**Siqi Li**  
 *University of Massachusetts Dartmouth*  
 
 This repository was developed and configured to streamline the training and evaluation of sequential neural networks operating on weather data.
